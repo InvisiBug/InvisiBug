@@ -13,7 +13,8 @@
 ## 🧑 About me
 🧑‍💻 On call software engineer with 10+ years experience with 5 years spent at Flutter UK&I where I built scalable web apps as part of a team.<br/>
 🏠 Built my own home automation system<br/>
-🎪 [Flowception](https://linktree.flowception.co.uk) co-founder<br/>
+<!-- 🎪 [Flowception](https://linktree.flowception.co.uk) co-founder<br/> -->
+🎪 Flowception co-founder<br/>
 🔥 Fire performer<br/>
 🤹‍♂️ Prop Maker<br/>
 🚥 LED performance space creator
