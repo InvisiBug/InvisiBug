@@ -7,8 +7,8 @@
 
 <!-- ![Banner](https://i.imgur.com/BXIsTp4.png) -->
 
-<!-- ![Banner](./images/Em-Kay.jpg) -->
-![Banner](./images/Matt-Kavanagh.png)
+![Banner](./images/Em-Kay.jpg)
+<!-- ![Banner](./images/Matt-Kavanagh.png) -->
 
 ## 🧑 About me
 🧑‍💻 On call software engineer with 10+ years experience with 5 years spent at Flutter UK&I where I built scalable web apps as part of a team.<br/>
